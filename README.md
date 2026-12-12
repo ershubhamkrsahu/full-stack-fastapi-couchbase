@@ -46,7 +46,7 @@ As it uses N1QL, a flavor of SQL, and there's no easy integration with Python, y
 
 Generate a backend and frontend stack using Python, including interactive API documentation.
 
-[![Screenshot](https://fastapi.tiangolo.com/img/index/index-03-swagger-02.png)](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase)
+![Screenshot](https://fastapi.tiangolo.com/img/index/index-03-swagger-02.png)
 
 ## Features
 
@@ -172,26 +172,22 @@ Please refer to <a href="https://dockerswarm.rocks" target="_blank">DockerSwarm.
 
 After using this generator, your new project (the directory created) will contain an extensive `README.md` with instructions for development, deployment, etc. You can pre-read [the project `README.md` template here too](./{{cookiecutter.project_slug}}/README.md).
 
-## Sibling project generators
-
-* Based on PostgreSQL: [https://github.com/tiangolo/full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql).
-
 ## Release Notes
 
 ### Latest Changes
 
-* Fix Windows line endings for shell scripts after project generation with Cookiecutter hooks. PR [#28](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/28).
+* Fix Windows line endings for shell scripts after project generation with Cookiecutter hooks. PR #28.
 * Remove `package-lock.json` to let everyone lock their own versions (depending on OS, etc).
-* Simplify Traefik labels for services. PR [#27](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/27).
-* Fix Flower Docker configuration. PR [#24](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/24).
+* Simplify Traefik labels for services. PR #27.
+* Fix Flower Docker configuration. PR #24.
 * Update testing scripts and typo.
-* Add normal user Pytest fixture. PR [#23](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/23).
-* Update Dockerfiles to use Couchbase from Debian image. PR [#20](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/20) by [@Gjacquenot](https://github.com/Gjacquenot).
-* Use new Pydantic types. PR [#21](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/21) by [@tehtbl](https://github.com/tehtbl).
+* Add normal user Pytest fixture. PR #23.
+* Update Dockerfiles to use Couchbase from Debian image. PR #20 by [@Gjacquenot](https://github.com/Gjacquenot).
+* Use new Pydantic types. PR #21 by [@tehtbl](https://github.com/tehtbl).
 
 ### 0.4.0
 
-* Fix security on resetting a password. Receive `password` and `token` as body, not query. PR [#16](https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/16).
+* Fix security on resetting a password. Receive `password` and `token` as body, not query. PR #16.
 
 * Forward arguments from script to `pytest` inside container.
 
@@ -199,7 +195,7 @@ After using this generator, your new project (the directory created) will contai
 
 ### 0.3.0
 
-* PR <a href="https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/15" target="_blank">#15</a>:
+* PR #15:
     * Update CRUD utils to use types better.
     * Simplify Pydantic model names, from `UserInCreate` to `UserCreate`, etc.
     * Upgrade packages.
@@ -212,7 +208,7 @@ After using this generator, your new project (the directory created) will contai
 
 ### 0.2.1
 
-* Fix frontend hijacking /docs in development. Using latest https://github.com/tiangolo/node-frontend with custom Nginx configs in frontend. <a href="https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/14" target="_blank">PR #14</a>.
+* Fix frontend hijacking /docs in development. Using latest https://github.com/tiangolo/node-frontend with custom Nginx configs in frontend. PR #14.
 
 * Update generated README. Minor typos.
 
@@ -222,7 +218,7 @@ After using this generator, your new project (the directory created) will contai
 
 ### 0.2.0
 
-**<a href="https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase/pull/7" target="_blank">PR #7</a>**:
+**PR #7**:
 
 * Simplify and update backend `Dockerfile`s.
 * Refactor and simplify backend code, improve naming, imports, modules and "namespaces".
