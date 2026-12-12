@@ -408,7 +408,7 @@ Then you have to create those labels in some nodes in your Docker Swarm mode clu
 
 #### `docker-auto-labels`
 
-You can use [`docker-auto-labels`](https://github.com/tiangolo/docker-auto-labels) to automatically read the placement constraint labels in your Docker stack (Docker Compose file) and assign them to a random Docker node in your Swarm mode cluster if those labels don't exist yet.
+You can use [`docker-auto-labels`](https://github.com/ershubhamkrsahu/docker-auto-labels) to automatically read the placement constraint labels in your Docker stack (Docker Compose file) and assign them to a random Docker node in your Swarm mode cluster if those labels don't exist yet.
 
 To do that, you can install `docker-auto-labels`:
 
@@ -723,11 +723,11 @@ Traefik UI: http://localhost.tiangolo.com:8090
 
 ## Project generation and updating, or re-generating
 
-This project was generated using https://github.com/tiangolo/full-stack-fastapi-couchbase with:
+This project was generated using https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase with:
 
 ```bash
 pip install cookiecutter
-cookiecutter https://github.com/tiangolo/full-stack-fastapi-couchbase
+cookiecutter https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase
 ```
 
 You can check the variables used during generation in the file `cookiecutter-config-file.yml`.
@@ -745,7 +745,7 @@ You can use that file while generating a new project to reuse all those variable
 For example, run:
 
 ```bash
-cookiecutter --config-file ./cookiecutter-config-file.yml --output-dir ../project-copy https://github.com/tiangolo/full-stack-fastapi-couchbase
+cookiecutter --config-file ./cookiecutter-config-file.yml --output-dir ../project-copy https://github.com/ershubhamkrsahu/full-stack-fastapi-couchbase
 ```
 
 That will use the file `cookiecutter-config-file.yml` in the current directory (in this project) to generate a new project inside a sibling directory `project-copy`.
